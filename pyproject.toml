@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serena-supervisor"
+version = "0.1.0"
+description = "A local MCP supervisor that multiplexes Serena workers per project."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.13"
+dependencies = [
+  "anyio>=4.13.0,<5",
+  "httpx>=0.28.1,<0.29",
+  "mcp>=1.27.0,<2",
+  "pydantic>=2.13.3,<3",
+  "pydantic-settings>=2.14.0,<3",
+  "starlette>=1.0.0,<2",
+  "uvicorn>=0.46.0,<0.47",
+]
+
+[project.scripts]
+serena-supervisor = "serena_supervisor.cli:main"
+
+[tool.setuptools]
+packages = ["serena_supervisor"]

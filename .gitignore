@@ -1,0 +1,12 @@
+.venv/
+.serena-runtime/
+.serena/
+__pycache__/
+.pytest_cache/
+*.pyc
+logs/
+run/
+build/
+*.egg-info/
+.env
+vendor/serena/
